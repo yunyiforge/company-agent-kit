@@ -1,0 +1,30 @@
+Company Agent Kit
+Copyright 2026 Company Agent Kit contributors
+
+This repository is independently implemented.
+
+Architectural inspiration:
+
+- Google Cloud Data Agent Kit
+  https://github.com/GoogleCloudPlatform/data-agent-kit
+
+  Company Agent Kit uses a similar public repository shape for marketplace
+  metadata, installable plugins, skills, and MCP integrations. No source code
+  from Google Cloud Data Agent Kit is copied into this repository.
+
+Related projects and standards:
+
+- Model Context Protocol
+  https://modelcontextprotocol.io/
+
+- MCP Toolbox for Databases
+  https://github.com/googleapis/mcp-toolbox
+
+- Feishu Open Platform
+  https://open.feishu.cn/
+
+- Lark Open Platform
+  https://open.larksuite.com/
+
+This project is not affiliated with or endorsed by Google, Google Cloud,
+Feishu, Lark, Anthropic, OpenAI, or the MCP Toolbox maintainers.

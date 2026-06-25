@@ -4,6 +4,7 @@
   "type": "module",
   "private": true,
   "description": "Feishu/Lark custom bot webhook MCP server for Company Agent Kit.",
+  "license": "Apache-2.0",
   "main": "dist/server.js",
   "scripts": {
     "build": "npm run typecheck && esbuild src/server.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/server.js",

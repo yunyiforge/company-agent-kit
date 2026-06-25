@@ -1,14 +1,18 @@
 # Company Agent Kit
 
+[中文说明](README.zh-CN.md)
+
 Company Agent Kit is a starter repository for publishing internal agent capabilities as installable plugins and MCP servers.
 
-It follows the same shape as public Data Agent Kit style repositories:
+It is an independent implementation inspired by the public [Google Cloud Data Agent Kit](https://github.com/GoogleCloudPlatform/data-agent-kit) repository shape:
 
 - a root plugin marketplace
 - a starter-pack plugin
 - skills that teach the agent internal operating rules
 - MCP servers for real integrations
 - safe database templates for PostgreSQL, MySQL, and ClickHouse
+
+No Google Cloud Data Agent Kit source code is copied into this repository.
 
 The repository is safe to publish to GitHub because it contains no credentials or live connection strings. Runtime secrets are supplied through environment variables or your enterprise secret manager.
 
@@ -119,3 +123,13 @@ Default stance:
 - every enterprise deployment should add audit logging around MCP server execution
 
 See [SECURITY.md](SECURITY.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Attribution
+
+Company Agent Kit is independently implemented. Its repository and plugin layout are inspired by [GoogleCloudPlatform/data-agent-kit](https://github.com/GoogleCloudPlatform/data-agent-kit), and its database template is designed to work with [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox).
+
+This project is not affiliated with or endorsed by Google, Google Cloud, Feishu, Lark, Anthropic, OpenAI, or the MCP Toolbox maintainers. See [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
