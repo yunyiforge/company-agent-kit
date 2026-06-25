@@ -3,7 +3,7 @@
 1. Replace repository placeholders:
 
 ```bash
-rg "YOUR_ORG|example.com"
+rg "yunyiforge|example.com"
 ```
 
 2. Validate JSON:
@@ -28,14 +28,13 @@ git init
 git add .
 git commit -m "feat: add company agent kit starter pack"
 git branch -M main
-git remote add origin git@github.com:YOUR_ORG/company-agent-kit.git
+git remote add origin git@github.com:yunyiforge/company-agent-kit.git
 git push -u origin main
 ```
 
 5. Install from GitHub clone:
 
 ```bash
-codex plugin marketplace add https://github.com/YOUR_ORG/company-agent-kit.git
+codex plugin marketplace add https://github.com/yunyiforge/company-agent-kit.git
 codex plugin install company-agent-kit-starter-pack@company-agent-kit
 ```
-

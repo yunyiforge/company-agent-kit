@@ -4,10 +4,10 @@
   "description": "Internal starter pack for Feishu workflows, local PostgreSQL/MySQL/ClickHouse access, reporting, and safe agent operations.",
   "author": {
     "name": "Company",
-    "email": "platform@example.com"
+    "email": "yunyiforge@users.noreply.github.com"
   },
-  "homepage": "https://github.com/YOUR_ORG/company-agent-kit",
-  "repository": "https://github.com/YOUR_ORG/company-agent-kit",
+  "homepage": "https://github.com/yunyiforge/company-agent-kit",
+  "repository": "https://github.com/yunyiforge/company-agent-kit",
   "license": "Apache-2.0",
   "keywords": [
     "feishu",

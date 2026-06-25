@@ -102,7 +102,7 @@ git init
 git add .
 git commit -m "feat: add company agent kit starter pack"
 git branch -M main
-git remote add origin git@github.com:YOUR_ORG/company-agent-kit.git
+git remote add origin git@github.com:yunyiforge/company-agent-kit.git
 git push -u origin main
 ```
 
@@ -119,4 +119,3 @@ Default stance:
 - every enterprise deployment should add audit logging around MCP server execution
 
 See [SECURITY.md](SECURITY.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-

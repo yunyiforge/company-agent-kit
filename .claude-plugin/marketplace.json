@@ -2,7 +2,7 @@
   "name": "company-agent-kit",
   "owner": {
     "name": "Company",
-    "email": "platform@example.com"
+    "email": "yunyiforge@users.noreply.github.com"
   },
   "metadata": {
     "version": "0.1.0",
@@ -13,11 +13,10 @@
       "name": "company-agent-kit-starter-pack",
       "source": {
         "source": "github",
-        "repo": "YOUR_ORG/company-agent-kit",
+        "repo": "yunyiforge/company-agent-kit",
         "ref": "main"
       },
       "description": "Internal starter pack for Feishu workflows, local databases, reporting, and safe agent operations."
     }
   ]
 }
-
