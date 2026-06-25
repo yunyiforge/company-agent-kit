@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Reporting"
+  short_description: "Create sourced internal reports and Feishu summaries"
+  default_prompt: "Create concise internal reports with source, window, caveats, and Feishu-ready wording."

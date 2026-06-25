@@ -1,0 +1,4 @@
+interface:
+  display_name: "Internal Database Query"
+  short_description: "Query PostgreSQL, MySQL, and ClickHouse safely"
+  default_prompt: "Use read-only internal database workflows to inspect schema, write bounded SQL, and summarize results."

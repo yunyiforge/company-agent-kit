@@ -1,0 +1,57 @@
+{
+  "name": "company-agent-kit-starter-pack",
+  "version": "0.1.0",
+  "description": "Internal starter pack for Feishu workflows, local PostgreSQL/MySQL/ClickHouse access, reporting, and safe agent operations.",
+  "mcpServers": {
+    "company_feishu": {
+      "command": "node",
+      "args": [
+        "./mcp/feishu/dist/server.js"
+      ],
+      "env": {
+        "FEISHU_WEBHOOK_URL": "$FEISHU_WEBHOOK_URL",
+        "FEISHU_WEBHOOK_SECRET": "$FEISHU_WEBHOOK_SECRET"
+      }
+    },
+    "company_db_toolbox": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@toolbox-sdk/server@1.5.0",
+        "--config",
+        "./mcp/templates/tools.yaml",
+        "--stdio"
+      ],
+      "env": {
+        "PG_HOST": "$PG_HOST",
+        "PG_PORT": "$PG_PORT",
+        "PG_DATABASE": "$PG_DATABASE",
+        "PG_USER": "$PG_USER",
+        "PG_PASSWORD": "$PG_PASSWORD",
+        "MYSQL_HOST": "$MYSQL_HOST",
+        "MYSQL_PORT": "$MYSQL_PORT",
+        "MYSQL_DATABASE": "$MYSQL_DATABASE",
+        "MYSQL_USER": "$MYSQL_USER",
+        "MYSQL_PASSWORD": "$MYSQL_PASSWORD",
+        "CLICKHOUSE_HOST": "$CLICKHOUSE_HOST",
+        "CLICKHOUSE_PORT": "$CLICKHOUSE_PORT",
+        "CLICKHOUSE_DATABASE": "$CLICKHOUSE_DATABASE",
+        "CLICKHOUSE_USER": "$CLICKHOUSE_USER",
+        "CLICKHOUSE_PASSWORD": "$CLICKHOUSE_PASSWORD"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Feishu Webhook URL",
+      "description": "Custom bot webhook URL for internal group notifications.",
+      "envVar": "FEISHU_WEBHOOK_URL"
+    },
+    {
+      "name": "Feishu Webhook Secret",
+      "description": "Optional custom bot signature secret.",
+      "envVar": "FEISHU_WEBHOOK_SECRET"
+    }
+  ]
+}
+

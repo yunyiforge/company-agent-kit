@@ -1,0 +1,75 @@
+# MCP Toolbox for Databases template.
+# This file is intentionally read-only by default. Replace or extend with
+# named business tools before exposing production data.
+
+kind: source
+name: company_pg
+type: postgres
+host: ${PG_HOST}
+port: ${PG_PORT}
+database: ${PG_DATABASE}
+user: ${PG_USER}
+password: ${PG_PASSWORD}
+---
+kind: source
+name: company_mysql
+type: mysql
+host: ${MYSQL_HOST}
+port: ${MYSQL_PORT}
+database: ${MYSQL_DATABASE}
+user: ${MYSQL_USER}
+password: ${MYSQL_PASSWORD}
+---
+kind: source
+name: company_clickhouse
+type: clickhouse
+host: ${CLICKHOUSE_HOST}
+port: ${CLICKHOUSE_PORT}
+database: ${CLICKHOUSE_DATABASE}
+user: ${CLICKHOUSE_USER}
+password: ${CLICKHOUSE_PASSWORD}
+---
+kind: tool
+name: pg_list_public_tables
+type: postgres-sql
+source: company_pg
+description: List public PostgreSQL tables visible to the read-only agent user.
+statement: |
+  SELECT table_schema, table_name
+  FROM information_schema.tables
+  WHERE table_schema = 'public'
+    AND table_type = 'BASE TABLE'
+  ORDER BY table_name
+  LIMIT 200;
+---
+kind: tool
+name: mysql_list_tables
+type: mysql-sql
+source: company_mysql
+description: List MySQL tables visible to the read-only agent user.
+statement: |
+  SELECT table_schema, table_name
+  FROM information_schema.tables
+  WHERE table_schema = DATABASE()
+  ORDER BY table_name
+  LIMIT 200;
+---
+kind: tool
+name: clickhouse_list_tables
+type: clickhouse-sql
+source: company_clickhouse
+description: List ClickHouse tables visible to the read-only agent user.
+statement: |
+  SELECT database, name AS table_name, engine
+  FROM system.tables
+  WHERE database = currentDatabase()
+  ORDER BY name
+  LIMIT 200;
+---
+kind: toolset
+name: readonly_discovery
+tools:
+  - pg_list_public_tables
+  - mysql_list_tables
+  - clickhouse_list_tables
+

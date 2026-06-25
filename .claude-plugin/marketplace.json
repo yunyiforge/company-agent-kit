@@ -1,0 +1,23 @@
+{
+  "name": "company-agent-kit",
+  "owner": {
+    "name": "Company",
+    "email": "platform@example.com"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Internal plugins and MCP servers for Feishu, local databases, reporting, and safe agent operations."
+  },
+  "plugins": [
+    {
+      "name": "company-agent-kit-starter-pack",
+      "source": {
+        "source": "github",
+        "repo": "YOUR_ORG/company-agent-kit",
+        "ref": "main"
+      },
+      "description": "Internal starter pack for Feishu workflows, local databases, reporting, and safe agent operations."
+    }
+  ]
+}
+

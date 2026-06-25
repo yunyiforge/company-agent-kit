@@ -1,0 +1,22 @@
+{
+  "name": "company-agent-kit",
+  "interface": {
+    "displayName": "Company Agent Kit"
+  },
+  "plugins": [
+    {
+      "name": "company-agent-kit-starter-pack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/company-agent-kit-starter-pack"
+      },
+      "description": "Internal starter pack for Feishu workflows, local PostgreSQL/MySQL/ClickHouse access, reporting, and safe agent operations.",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
+

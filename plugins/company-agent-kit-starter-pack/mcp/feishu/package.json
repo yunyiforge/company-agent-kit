@@ -1,0 +1,28 @@
+{
+  "name": "@company-agent-kit/feishu-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Feishu/Lark custom bot webhook MCP server for Company Agent Kit.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "npm run typecheck && esbuild src/server.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts",
+    "test": "node --test --import tsx test/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

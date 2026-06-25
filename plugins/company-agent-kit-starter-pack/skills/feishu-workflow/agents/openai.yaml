@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Workflow"
+  short_description: "Send safe Feishu/Lark notifications and reports"
+  default_prompt: "Use Feishu workflow rules to draft or send safe internal messages."

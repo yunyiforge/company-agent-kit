@@ -1,0 +1,7 @@
+{
+  "name": "company-agent-kit-starter-pack",
+  "version": "0.1.0",
+  "description": "Internal starter pack for Feishu workflows, local PostgreSQL/MySQL/ClickHouse access, reporting, and safe agent operations.",
+  "mcpServers": "./.claude-mcp.json"
+}
+

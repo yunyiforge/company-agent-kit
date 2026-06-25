@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+dist/
+!plugins/company-agent-kit-starter-pack/mcp/feishu/dist/
+!plugins/company-agent-kit-starter-pack/mcp/feishu/dist/server.js
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+__pycache__/
+.pytest_cache/

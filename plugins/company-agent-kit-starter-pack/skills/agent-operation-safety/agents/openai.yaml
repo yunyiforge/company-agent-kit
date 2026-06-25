@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Operation Safety"
+  short_description: "Apply enterprise safety checks before tool use"
+  default_prompt: "Use enterprise safety rules before database, Feishu, shell, or production side effects."

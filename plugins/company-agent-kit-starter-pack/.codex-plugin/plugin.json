@@ -1,0 +1,37 @@
+{
+  "name": "company-agent-kit-starter-pack",
+  "version": "0.1.0",
+  "description": "Internal starter pack for Feishu workflows, local PostgreSQL/MySQL/ClickHouse access, reporting, and safe agent operations.",
+  "author": {
+    "name": "Company",
+    "email": "platform@example.com"
+  },
+  "homepage": "https://github.com/YOUR_ORG/company-agent-kit",
+  "repository": "https://github.com/YOUR_ORG/company-agent-kit",
+  "license": "Apache-2.0",
+  "keywords": [
+    "feishu",
+    "lark",
+    "mysql",
+    "postgresql",
+    "clickhouse",
+    "mcp",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Company Agent Kit Starter Pack",
+    "shortDescription": "Feishu, local databases, reporting, and safety workflows for internal agents.",
+    "longDescription": "A company-facing starter pack that equips coding agents with Feishu/Lark notification tools, read-only PostgreSQL/MySQL/ClickHouse database templates, reporting workflows, and enterprise safety rules. It is designed to be published publicly without credentials and configured privately at runtime.",
+    "developerName": "Company",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "You are an internal data and workflow assistant. Use read-only database access by default, protect secrets, and ask before sending broad Feishu messages or running side-effecting operations."
+    ]
+  }
+}
